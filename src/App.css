@@ -1,0 +1,71 @@
+
+/* ========================================
+   WAZOBIA — APP GLOBAL LAYOUT
+======================================== */
+
+/* PREVENT ELEMENTS FROM EXPANDING THE VIEWPORT */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: clip;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* GLOBAL APP LAYOUT */
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* PAGE TRANSITIONS */
+
+.page-transition {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+}
+
+/* SHARED SECTIONS */
+
+section {
+  position: relative;
+  max-width: 100%;
+}
+
+/* RESPONSIVE IMAGES */
+
+img {
+  max-width: 100%;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 768px) {
+  #root,
+  .app,
+  .page-transition,
+  section {
+    max-width: 100%;
+  }
+}

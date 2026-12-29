@@ -1,0 +1,177 @@
+
+/* ========================================
+   WAZOBIA — PREMIUM FOOTER
+======================================== */
+
+.site-footer {
+  position: relative;
+  width: 100%;
+  padding: 80px 7% 25px;
+  background: rgba(7, 22, 17, 0.96);
+  color: var(--color-cream);
+  border-top: 1px solid rgba(214, 173, 96, 0.25);
+  box-sizing: border-box;
+}
+
+/* MAIN FOOTER */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr 1.2fr;
+  gap: 70px;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding-bottom: 65px;
+}
+
+/* BRAND */
+
+.footer-brand {
+  max-width: 380px;
+}
+
+.footer-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.footer-brand h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.footer-brand h2 span {
+  color: var(--color-gold);
+}
+
+.footer-brand p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: rgba(245, 240, 230, 0.65);
+  margin-bottom: 25px;
+}
+
+.footer-tagline {
+  display: inline-block;
+  color: var(--color-gold);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+/* FOOTER HEADINGS */
+
+.footer-links h3,
+.footer-contact h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  margin-bottom: 25px;
+  color: var(--color-gold-light);
+}
+
+/* LINKS */
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.footer-links a,
+.footer-contact a {
+  color: rgba(245, 240, 230, 0.7);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--color-gold-light);
+  transform: translateX(5px);
+}
+
+/* CONTACT */
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.footer-contact p {
+  color: rgba(245, 240, 230, 0.55);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-top: 5px;
+}
+
+/* BOTTOM BAR */
+
+.footer-bottom {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding-top: 25px;
+  border-top: 1px solid rgba(214, 173, 96, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-bottom p,
+.footer-bottom > span {
+  color: rgba(245, 240, 230, 0.45);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.footer-gold {
+  color: var(--color-gold);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+    max-width: 550px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .site-footer {
+    padding: 60px 25px 25px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

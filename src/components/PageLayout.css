@@ -1,0 +1,18 @@
+.page-layout {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(9, 27, 21, 0.96) 0%,
+      rgba(12, 34, 26, 0.86) 45%,
+      rgba(12, 34, 26, 0.72) 100%
+    ),
+    url('/images/wazobia%20culture.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  color: var(--color-cream);
+}

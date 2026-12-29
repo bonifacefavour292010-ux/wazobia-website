@@ -1,0 +1,176 @@
+
+/* ========================================
+   WAZOBIA — HOME PAGE
+======================================== */
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 180px 8% 100px;
+
+  display: flex;
+  align-items: center;
+
+  position: relative;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(9, 27, 21, 0.96) 0%,
+      rgba(12, 34, 26, 0.86) 45%,
+      rgba(12, 34, 26, 0.45) 100%
+    ),
+    url('/images/wazobia%20culture.jpg');
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* SUBTLE GOLD AMBIENCE */
+
+.hero::before {
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  top: -150px;
+  right: -100px;
+
+  background: rgba(214, 173, 96, 0.08);
+  filter: blur(100px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+  max-width: 800px;
+  position: relative;
+  z-index: 2;
+  animation: heroReveal 1s ease forwards;
+}
+
+/* TYPOGRAPHY */
+
+.eyebrow {
+  color: var(--color-gold);
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 7vw, 92px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 0;
+}
+
+.hero h1 span {
+  display: block;
+  color: var(--color-gold-light);
+  font-style: italic;
+}
+
+.hero-description {
+  max-width: 580px;
+  font-size: 16px;
+  line-height: 1.9;
+  color: rgba(245, 240, 230, 0.72);
+  margin: 30px 0;
+}
+
+/* HERO BUTTONS */
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 35px;
+}
+
+.button {
+  padding: 16px 26px;
+  border-radius: 40px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.button-primary {
+  background: var(--color-gold);
+  color: var(--color-primary);
+  box-shadow: 0 8px 25px rgba(214, 173, 96, 0.15);
+}
+
+.button-primary:hover {
+  background: var(--color-gold-light);
+  transform: translateY(-4px);
+}
+
+.button-outline {
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  color: var(--color-cream);
+}
+
+.button-outline:hover {
+  border-color: var(--color-gold);
+  transform: translateY(-4px);
+}
+
+.hero-note {
+  margin-top: 45px;
+  font-size: 12px;
+  color: rgba(245, 240, 230, 0.5);
+  letter-spacing: 1px;
+}
+
+/* ANIMATION */
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE HOME */
+
+@media (max-width: 650px) {
+  .hero {
+    padding: 150px 6% 80px;
+    background-position: 60% center;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 11vw, 65px);
+    letter-spacing: -1px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .button {
+    padding: 15px 22px;
+  }
+}
